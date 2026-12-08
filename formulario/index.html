@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FH ® | Contrataciones</title>
+    <link href="/css/estilos.css" rel="stylesheet">
+    <script src="/js/menu.js" defer></script>
+    <script src="/js/formulario.js" defer></script>
+    <link href="/css/menu.css" rel="stylesheet" >
+    <link  href="/css/formulario.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <!-- Menú hamburguesa -->
+         <nav class="navbar">
+      <div class="logo" id="logo"><a href="/index.html"><img src="/img/logo-brand.svg" alt="FH-Logo"></a></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/index.html">Inicio</a></li>
+        <li>
+          <a href="/Fotografia/index.html">Fotografía</a>
+        </li>
+        <li>
+          <a href="/Videos/index.html">Audiovisual</a>
+        </li>
+        <li>
+          <a href="/branding/index.html">Branding</a>
+        </li>
+        <li><a href="/formulario/index.html">Contrataciones</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+    <!-- cierre Menú hamburguesa -->
+    </header>
+ <main>
+
+<section class="contratacion">
+  <h2>¿Trabajamos juntos?</h2>
+  <p>Contame sobre tu proyecto y qué servicio estás buscando.</p>
+
+  <form id="formContratacion" action="procesar_formulario.php">
+
+    <label for="nombre">Nombre y apellido:</label>
+    <input class="formtexto" type="text" id="nombre" required>
+
+    <label for="email">Correo electrónico:</label>
+    <input class="formtexto" type="email" id="email" required>
+
+    <label for="tel">Número de teléfono:</label>
+    <input class="formtexto" type="tel" id="tel" required>
+
+    <label for="empresa">Empresa o marca:</label>
+    <input class="formtexto" type="text" id="empresa">
+
+    <label>Servicio que necesitas:</label>
+    <div class="servicios">
+      <label>
+        <input class="radio" type="radio" name="servicio"
+        value="Branding" required>
+        Branding
+      </label>
+
+      <label>
+        <input class="radio" type="radio" name="servicio"
+        value="Fotografía">
+        Fotografía
+      </label>
+
+      <label>
+        <input class="radio" type="radio" name="servicio"
+        value="Videos">
+        Videos
+      </label>
+    </div>
+
+    <label for="descripcion">Contame sobre tu proyecto:</label>
+    <textarea id="descripcion" required></textarea>
+
+    <label for="presupuesto">Presupuesto estimado:</label>
+    <select id="presupuesto">
+      <option value="" selected disabled>Seleccionar</option>
+      <option value="bajo">$50.000 - $100.000</option>
+      <option value="medio">$100.000 - $200.000</option>
+      <option value="alto">$200.000 - $300.000</option>
+    </select>
+
+    <button type="submit">Enviar</button>
+
+  </form>
+
+<!--Modal-->
+
+<div id="mensajeGracias" class="modal">
+    <div class="modal-contenido">
+        <button type="button" class="cerrar-modal" id="cerrarModal">&times;</button>
+
+        <div class="icono-exito">
+            ✓
+        </div>
+
+        <h2>¡Muchas gracias!</h2>
+
+        <p>
+            Tu solicitud fue enviada correctamente.
+            Me pondré en contacto con vos lo antes posible
+            para conversar sobre tu proyecto.
+        </p>
+
+        <button type="button" id="btnAceptar">
+            ACEPTAR
+        </button>
+    </div>
+</div>
+<!--cierre modal-->
+</section>
+ </main>
+
+  <footer class="footer">
+      <p class="foot-p">Contactos</p>
+      <a class="footer-logos" href="https://www.instagram.com/frann.henseler/" target="_blank"> <img src="/img/instagram.png" alt="instagram">Instagram</a>
+      <a class="footer-logos" href="https://www.youtube.com/@DobleteDenigrante" target="_blank"> <img src="/img/youtube.png" alt="youtube">Youtube</a>
+      <a class="footer-logos" href="https://wa.me/5491139178246" target="_blank"> <img src="/img/whatsapp.png" alt="whatsapp">Whatsapp</a>
+      <a class="footer-logos" href="https://outlook.office.com/mail/deeplink/compose?to=fhenseler@uade.edu.ar" target="_blank"> <img src="/img/mail.png" alt="mail">Email</a>
+      <a class="boton-home" href="/formulario/index.html">Contratar</a>
+  </footer>
+    
+</body>
+</html>
