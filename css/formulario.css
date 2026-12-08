@@ -1,0 +1,102 @@
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal-contenido {
+    position: relative;
+    background-color: #111315;
+    border: 1px solid #383c40;
+    border-radius: 15px;
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: 40px 25px;
+    text-align: center;
+
+    animation: aparecer 0.3s ease;
+}
+
+.modal-contenido h2 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin: 20px 0 10px;
+}
+
+.modal-contenido p {
+    color: #aaaaaa;
+    line-height: 1.6;
+    font-size: 0.9rem;
+}
+
+
+.icono-exito {
+    width: 65px;
+    height: 65px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #ffffff;
+    font-size: 2rem;
+    margin: 0 auto;
+}
+
+.cerrar-modal {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+
+    background: none;
+    border: none;
+    color: #aaaaaa;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+
+#btnAceptar {
+    background-color: #ffffff;
+    color: #111315;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 5px;
+
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#btnAceptar:hover {
+    background-color: #cccccc;
+}
+
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

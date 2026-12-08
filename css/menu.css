@@ -1,0 +1,163 @@
+/* Estilos base para Mobile First */
+body, ul, li, a {
+  margin: 0;
+  padding: 0;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+header {
+  background-color: #D8D0C3;
+  /*background-color: #c2701e;*/
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 4.5em;
+}
+
+.logo {
+  position: absolute;
+  top: 1.2em;
+  left: 0.3em;
+}
+
+.logo a {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+  padding: 0.8em;
+}
+
+.nav-links {
+  display: none;
+  list-style: none;
+  flex-direction: column;
+/*  background-color: #333;*/
+  width: 100%;
+  text-align: center;
+  margin-top: 4.5em;
+}
+
+.nav-links ul {
+  list-style-type: none;
+}
+
+.nav-links li {
+  width: 100%;
+}
+
+.nav-links a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 2em 0;
+  border-top: 1px solid #555;
+}
+
+.nav-links a:hover {
+  background-color: #555;
+}
+
+.dropdown-content {
+  display: none;
+  background-color: #333;
+  text-align: left;
+}
+
+.dropdown-content a {
+  color: white;
+  background-color: #777;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #555;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.hamburger {
+  position: absolute;
+  top: 0.4em;
+  right: 0.8em;
+  display: flex;
+  flex-direction: column;
+  padding: 0.75em;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 0.25em;
+  background-color: white;
+  margin: 0.25em 0;
+  width: 1.9em;
+}
+
+.nav-active {
+  display: flex;
+}
+
+/* Modo Mobile: Mostrar/Ocultar dropdown cuando tiene la clase activa */
+.show-dropdown {
+  display: block;
+}
+
+/* Media Query para pantallas más grandes (tablet y desktop) */
+@media (min-width: 1024px) {
+
+
+
+  /* Mostrar logo siempre en pantallas grandes */
+  .logo {
+    display: block;
+    position: static;
+    align-self: unset;
+  }
+
+  .logo a {
+    padding: 0.8em 1.2em;
+  }
+  
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: transparent;
+    width: auto;
+    margin-top: 0;
+  }
+
+  .nav-links a {
+    padding: 0.8em 1.2em;
+    border-top: none;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: -1em;
+    z-index: 1;
+    min-width: calc(100% + 2em);
+  }
+
+  .dropdown-content a {
+    background-color: transparent;
+  }
+
+  .nav-links li {
+    position: relative;
+  }
+
+}

@@ -1,0 +1,132 @@
+
+.vi .video-card{
+    cursor: pointer;
+    padding: 3%;
+    background-color: var(--color-detalles) ;
+    margin: 3%;
+    border-radius: 6px;
+}
+
+
+.videos-menu .video-card{
+    cursor: pointer;
+    background-color: var(--color-detalles) ;
+    margin: 4%;
+    border-radius: 6px;
+}
+
+.video-card img{
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+
+.video-card:hover img{
+    opacity: 0.7;
+    transform: scale(1.02);
+}
+
+.video-card span{
+    color: var(--color-tipografia);
+    font-size: 12px;
+}
+
+.floating-player {
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+
+    transform: translate(-50%, -50%);
+
+    width: 750px;
+    max-width: 90vw;
+
+    background: var(--color-principal);
+    color: var(--color-tipo);
+
+    border: 1px solid var(--color-tipo);
+    outline: 1px solid var(--color-principal);
+
+
+    z-index: 99999;
+
+    box-shadow:
+        0 0 0 100vmax rgba(0, 0, 0, 0.88),
+        0 15px 50px rgba(0, 0, 0, 0.9);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.3s ease;
+}
+
+.floating-player.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.player-header {
+    position: relative;
+    height: 55px;
+    padding: 0 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: var(--color-principal);
+    border-bottom: 2px solid var(--color-tipo);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.player-controls {
+    display: flex;
+    gap: 15px;
+    z-index: 2;
+}
+
+.player-controls button {
+    background: transparent;
+    border: none;
+    color: #000000;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.player-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    position: relative;
+    z-index: 1000;
+}
+
+.player-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.floating-player.minimized {
+    width: 280px;
+
+    top: auto;
+    left: auto;
+    right: 25px;
+    bottom: 25px;
+
+    transform: none;
+}
+
+.floating-player.minimized .player-video {
+    display: none;
+}
+
+    

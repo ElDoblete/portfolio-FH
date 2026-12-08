@@ -1,0 +1,548 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+:root {
+    --color-principal: #efe7f3;
+    --color-tipografia: #252525;
+    --color-detalles: #D8D0C3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+/*------------------------------------------------------------------------------------------------plantilla-----------------------------------------------------------------------------------*/
+
+/**----------------------- main -----------------------**/
+
+main > div{
+    width: 100%;
+    min-height: 90vh;
+    background-color: var(--color-principal);
+}
+
+/**----------------------- footer -----------------------**/
+
+.footer{
+    padding: 3% 7% 1.5%;
+    }
+
+footer{
+    background-color: var(--color-detalles);
+}
+
+
+.foot-p{
+    font-size: 1.2em;
+    text-align: center;
+    padding-bottom: 3%;
+}
+
+.footer-logos{
+    display: flex;
+    justify-content: center;
+    padding: 1%;
+    text-decoration: none;
+    color: white;
+}
+
+.footer-logos img{
+    width: 8%;
+    margin-right: 2%;
+}
+
+
+p{
+    font-size: 1.1em;
+}
+
+/*------------------------------------------------------------------------------------------------home-----------------------------------------------------------------------------------*/
+
+.intro-seccion {
+    padding: 4%;
+    margin: 0  5%;
+    border-radius: 6px;
+}
+
+.intro-seccion h1 {
+    font-size: 1.8em;
+    color: var(--color-tipografia);
+}
+
+.intro-seccion p {
+    font-size: 1em;
+}
+
+.contratar{
+    padding: 5%;
+}
+
+.diseñador{
+  margin-top: 2%;
+  margin-bottom: 3%;
+  width: 100%;
+  border-radius: 15px;
+}
+
+.boton-home{
+  display: flex;
+  justify-content: center;
+  margin-top: 5%;
+  background-color: var(--color-tipografia);
+  color: white;
+  text-decoration: none;
+  padding: 3%;
+  width: 50%;
+  border-radius: 5px;
+  margin: auto;
+  margin-top: 5%;
+}
+
+.nombre{
+  font-size: 2.5em;
+}
+
+.fh{
+    font-size: 1em;
+}
+
+.menu-desc:first-of-type{
+  margin-bottom: 5%;
+}
+
+
+.menu-desc{
+  font-size: 1.5em;
+}
+
+p.menu{
+    margin-top: 2%;
+    font-size: 1.1em;
+}
+
+article.videos-menu{
+  background-color: var(--color-detalles);
+  padding: 5%;
+}
+
+
+article.fotografia-menu{
+    padding: 5%;
+}
+
+
+#sec{
+    background-color: var(--color-tipografia);
+    color: #cccccc;
+}
+
+#sec .boton-home{
+    background-color: var(--color-detalles);
+    color: var(--color-tipografia);
+}
+
+
+
+
+/*------------------------------------------------------------------------------------------------cierre menú------------------------------------------------------------------------------*/
+
+/*------------------------------------------------------------------------------------------------formulario-----------------------------------------------------------------------------------*/
+
+.contratacion{
+    background-color: var(--color-detalles);
+    border-radius: 15px;
+    color: var(--color-tipografia);
+    max-width: 90%;
+    padding: 5%;
+    margin: 4% auto;
+}
+
+.contratacion h2{
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+.contratacion p{
+    margin-bottom: 2em;
+}
+
+#formContratacion{
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+}
+
+#formContratacion input.formtexto{
+    width: 100%;
+    padding: 14px;
+    background-color: var(--color-tipografia);
+    border-radius: 6px;
+    color: white; 
+}
+
+#formContratacion textarea{
+    width: 100%;
+    padding: 14px;
+    background-color: var(--color-tipografia);
+    border-radius: 6px;
+    color: white; 
+}
+
+#formContratacion select{
+    width: 100%;
+    padding: 14px;
+    background-color: var(--color-tipografia);
+    border-radius: 6px;
+    color: white; 
+}
+
+#formContratacion textarea{
+    min-height: 7em;
+    resize: vertical;
+}
+
+.servicios{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 40%;
+}
+
+
+.servicios label{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    background-color: var(--color-tipografia);
+    border-radius: 6px;
+    color: white;
+}
+
+.servicios input.radio{
+    accent-color: #aa0000;
+}
+
+#formContratacion button {
+    background-color: white;
+    color: var(--color-tipografia);
+    border: none;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+
+/*----------------------------------------------------------------------------------------cierre formulario-----------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------videos-----------------------------------------------------------------------------------*/
+
+
+
+h1.video{
+    padding-top: 1%;
+    text-align: center;
+}
+
+h2.cancion{
+    text-align: center;
+    color: var(--color-tipografia);
+    margin-top: 2%;
+}
+
+.videos{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+article.songbox{
+    padding: 1%;
+}
+
+.imgcancion{
+    border-radius: 6px;
+}
+
+
+
+/*-------------------------------------------------------------------------------------------cierre videos-----------------------------------------------------------------------------------*/
+
+/*------------------------------------------------------------------------------------------------branding-----------------------------------------------------------------------------------*/
+
+.branding{
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.brandin{
+    width: 100%;
+    background-color: var(--color-detalles);
+    border-radius: 8px;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+
+.brandin img{
+    width: 75%;
+    padding: 2%;
+}
+
+.info-bran{
+    padding: 2%;
+}
+
+
+.vid-branding .cancion{
+    padding-bottom: 2%;
+    padding-top: 2%;
+}
+
+.vid-branding .video-card{
+    width: 100%;
+    background-color: var(--color-detalles);
+    border-radius: 8px;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+
+.tripi{
+    border-radius: 20px;
+    margin-top: 1%;
+}
+
+.vid-branding .imgcancion{
+    padding: 3%;
+    border-radius: 20px;
+}
+
+
+/*---------------------------------------------------------------------------------branding------------------------------------------------------------------------------------------*/
+
+
+
+/*------------------------------------------------------------------------------------Fotografia------------------------------------------------------------------------------------------*/
+
+
+div.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 4%;
+}
+
+
+/*---------------------------------------------------------------------------------cierre Fotografia------------------------------------------------------------------------------------------*/
+
+
+/**----------------------------------------------------------------------------- desktop ---------------------------------------------------------------------------------------------------**/
+
+
+
+@media (min-width: 1024px) {
+
+   .footer{
+    display: flex;
+   }
+
+   .footer-logos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+
+    .footer-logos img{
+    width: 10%;
+    height: 30%;
+}
+
+   .boton-home {
+    width: 10%;
+    padding: 1%;
+}
+
+
+
+.intro-seccion p {
+    margin-top: 1%;
+    font-size: 1.15em;
+
+}
+
+
+/*------------------------------------------------------------------------------------------------home-----------------------------------------------------------------------------------*/
+
+.contratar .boton-home {
+    margin-top: 12%;
+    margin-bottom: -2%;
+}
+
+
+.presenta{
+    display: flex;
+    margin-bottom: -10%;
+    margin-top: -1%;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+
+img.diseñador{
+   width: 40%;
+   margin: 0 auto;
+   margin-bottom: 5%;
+}
+
+
+
+.diseñador-div{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.audiovisual{
+    display: flex;
+    margin-top: -10%;
+    margin-bottom: -10%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.fotos{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: -6%;
+    margin-top: -10%;
+}
+
+.fotografia-menu .gallery{
+    width: 100%;
+}
+
+
+.fotografia-menu:last-of-type .gallery{
+    width: 80%;
+}
+
+.boton-home:hover{
+    background-color: #7a6464 ;
+}
+
+#sec .boton-home:hover{
+    background-color: #7a6464;
+}
+
+
+
+
+/*---------------------------------------------------------------------------------------------cierre home-----------------------------------------------------------------------------------*/
+
+/*------------------------------------------------------------------------------------------------formulario-----------------------------------------------------------------------------------*/
+
+
+.servicios label:hover {
+    background-color: #3a3939;
+}
+
+
+.servicios label{
+    cursor: pointer;
+}
+
+#formContratacion button{
+    cursor: pointer;
+}
+
+#formContratacion button:hover {
+    background-color: #cccccc;
+}
+/*---------------------------------------------------------------------------------------------cierre formulario--------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------videos-----------------------------------------------------------------------------------*/
+ section.vi{
+    display: flex;
+    flex-wrap: wrap;
+    }
+    
+.songbox{
+    width: 33.3%;
+    }
+
+
+
+/*------------------------------------------------------------------------------------------cierre videos-----------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------branding-----------------------------------------------------------------------------------*/
+
+
+.brandin{
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 3%;
+}
+
+.brandin img{
+    width: 30%;
+}
+
+.tripi{
+    border-radius: 30px;
+}
+
+.info-bran{
+    width: 50%;
+    padding: 3%;
+}
+
+.info-bran h3{
+    margin-bottom: 2%;
+}
+
+.vid-branding .video-card{
+    width: 100%;
+    margin: auto;
+}
+
+.vid-branding .imgcancion{
+    width: 60%;
+    border-radius: 47px;
+    margin: auto;
+}
+
+.vid-branding .cancion{
+    margin-top: -3%;
+    margin-bottom: -3%;
+}
+
+.vid-branding .info-bran{
+    width: 100%
+}
+
+
+
+
+/*--------------------------------------------------------------------------------------Fotografia------------------------------------------------------------------------------------------*/
+.gallery{
+    max-width: 90%;
+    margin: auto;
+    }
+
+.galeria{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    }
+
+/*---------------------------------------------------------------------------------cierre Fotografia------------------------------------------------------------------------------------------*/
+
+}
