@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="/css/estilos.css" rel="stylesheet">
+    <script src="/js/videos.js" defer></script>
+    <script src="/js/menu.js" defer></script>
+    <link href="/css/videos.css" rel="stylesheet">
+    <link href="/css/menu.css" rel="stylesheet">
+    
+    <title>FH ® | Videos</title>
+</head>
+<body>
+    <header>
+        <!-- Menú hamburguesa -->
+         <nav class="navbar">
+      <div class="logo" id="logo"><a href="/index.html"><img src="/img/logo-brand.svg" alt="FH-Logo"></a></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/index.html">Inicio</a></li>
+        <!-- Primer dropdown -->
+        <li >
+          <a href="/fotografia/index.html">Fotografía</a>
+        </li>
+        <!-- Segundo dropdown -->
+        <li >
+          <a href="/videos/index.html">Audiovisual</a>
+        </li>
+        <li>
+          <a href="/branding/index.html">Branding</a>
+        </li>
+        <li><a href="/formulario/index.html">Contrataciones</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+    <!-- cierre Menú hamburguesa -->
+    </header>
+   <!-- ventana emergente de video -->
+    
+    <div id="floating-player" class="floating-player">
+
+        <div class="player-header">
+            <span id="player-title">NOW PLAYING</span>
+
+            <div class="player-controls">
+                <button id="close-player">×</button>
+            </div>
+        </div>
+        <div class="player-video">
+            <iframe
+                id="youtube-player"
+                src="."
+                allow="autoplay; encrypted-media; fullscreen"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <main>
+        <section class="intro-seccion">
+    <h1>AUDIOVISUAL</h1>
+    <p>
+        Creo contenido audiovisual pensado para captar la atención y conectar con el público. Ofrezco servicios de edición de video, creación de contenido para redes sociales, videos promocionales y proyectos audiovisuales personalizados. Combino creatividad, ritmo, narrativa y recursos visuales para transformar ideas en videos dinámicos, entretenidos y efectivos.
+    </p>
+</section>
+    <section class="vi">
+                
+                <article class="songbox">
+                    <div class="video-card" data-video-id="https://www.youtube.com/embed/Q2hH5mog1WQ?si=J_jsjF-atohGhQR0">
+                        <div>
+                            <img class="imgcancion" src="img/fin-steam-arg.jpg" alt="fin-steam-arg">
+                        </div>
+                        <h2 class="cancion">¿El fin de steam argentina?</h2>
+                    </div>
+                </article>
+            <article class="songbox">
+             <div class="video-card" data-video-id="https://www.youtube.com/embed/aoX-Omt38fI?si=1-Blb3KyCYnT9DxK">
+                <div>
+                    <img class="imgcancion" src="img/randomnautica-video.jpg" alt="randomnautica-video">
+                </div>
+                <h2 class="cancion">Randomnautica en un bosque</h2>
+            </div>
+            </article>
+            <article class="songbox">
+             <div class="video-card" data-video-id="https://www.youtube.com/embed/7DN_T-hrQOM?si=Oi2WXj9D8LgVCIqK">
+                <div>
+                    <img class="imgcancion" src="img/fnaf-1-comienzo.jpg" alt="fnaf-1-buen-comienzo">
+                </div>
+                <h2 class="cancion">¿FNaF 1 fue un buen comienzo?</h2>
+            </div>
+            </article>
+            <article class="songbox">
+             <div class="video-card" data-video-id="https://www.youtube.com/embed/lDYKrk-seRg?si=wETE60fEhGVBXRPB">
+                <div>
+                    <img class="imgcancion" src="img/outlast-miedo.jpg" alt="empanadas-freddy-cocina">
+                </div> 
+                <h2 class="cancion">Jugando OUTLAST en vivo</h2>
+            </div>
+            </article>
+            <article class="songbox">
+             <div class="video-card" data-video-id="https://www.youtube.com/embed/M1V9LAW7I_E?si=OM9vnK-sWQWbXNdX">
+                <div>
+                    <img class="imgcancion" src="img/hamburguesas-morada-cocina.jpg" alt="hamburguesas-morada-cocina">
+                </div>
+                <h2 class="cancion">Cocina denigrante</h2>
+            </div>
+            </article>
+            <article class="songbox">
+             <div class="video-card" data-video-id="https://www.youtube.com/embed/Qpl_oegisko?si=aUV8glnue7e3b3rX">
+                <div>
+                    <img class="imgcancion" src="img/mejores-momentos-gtav.jpg" alt="mejores-momentos-gtav">
+                </div>
+                <h2 class="cancion">GTA V : Best moments</h2>
+            </div>
+            </article>
+         </section>
+    </main>
+    <footer class="footer">
+      <p class="foot-p">Contactos</p>
+      <a class="footer-logos" href="https://www.instagram.com/frann.henseler/" target="_blank"> <img src="/img/instagram.png" alt="instagram">Instagram</a>
+      <a class="footer-logos" href="https://www.youtube.com/@DobleteDenigrante" target="_blank"> <img src="/img/youtube.png" alt="youtube">Youtube</a>
+      <a class="footer-logos" href="https://wa.me/5491139178246" target="_blank"> <img src="/img/whatsapp.png" alt="whatsapp">Whatsapp</a>
+      <a class="footer-logos" href="https://outlook.office.com/mail/deeplink/compose?to=fhenseler@uade.edu.ar" target="_blank"> <img src="/img/mail.png" alt="mail">Email</a>
+      <a class="boton-home" href="/formulario/index.html">Contratar</a>
+    </footer>
+</body>
+</html>
