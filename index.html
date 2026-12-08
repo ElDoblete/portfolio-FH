@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FH ® | Inicio</title>
+    <link href="/css/estilos.css" rel="stylesheet">
+    <link href="/css/galeria.css" rel="stylesheet">
+    <link href="/css/menu.css" rel="stylesheet">
+    <link href="/css/videos.css" rel="stylesheet">
+    <script src="/js/menu.js" defer></script>
+    <script src="/js/videos.js" defer></script>
+    <script src="/js/images.js" defer></script>
+    
+</head>
+<body>
+    <!-- cierre Menú hamburguesa -->
+    <header>
+        <!-- logo -->
+        <!-- Menú hamburguesa -->
+         <nav class="navbar">
+      <div class="logo" id="logo"><a href="/index.html"><img src="/img/logo-brand.svg" alt="FH-Logo"></a></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/index.html">Inicio</a></li>
+        <li>
+          <a href="/fotografia/index.html" >Fotografía</a>
+        </li>
+        <li>
+          <a href="/videos/index.html">Audiovisual</a>
+        </li>
+         <li>
+          <a href="/branding/index.html">Branding</a>
+         </li>
+        <li><a href="/formulario/index.html">Contrataciones</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+    <!-- cierre Menú hamburguesa -->
+    </header>
+<!-- ventana emergente de video -->
+    
+    <div id="floating-player" class="floating-player">
+
+        <div class="player-header">
+            <span id="player-title">NOW PLAYING</span>
+
+            <div class="player-controls">
+                <button id="close-player">×</button>
+            </div>
+        </div>
+        <div class="player-video">
+            <iframe
+                id="youtube-player"
+                src="."
+                allow="autoplay; encrypted-media; fullscreen"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <!-- cierre ventana emergente de vide -->
+
+     <!-- ventana emergente de img -->
+  <div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImage">
+    <div class="controls">
+      <button id="prevBtn">&#10094;</button>
+      <button id="nextBtn">&#10095;</button>
+    </div>
+  </div>
+<!-- cierre ventana emergente -->
+
+
+    <main>
+      
+        <section>
+            <article class="contratar">
+              <div class="presenta">
+            <div class="nombres">
+                <h1 class="nombre">FRANHENSELER.</h1>
+                <h2 class="fh">FH®</h2>
+            </div>
+            <div class="diseñador-div">
+            <img class="diseñador" src="/img/fran.jpg" alt="fran-diseñador">
+            <h3>Diseño Multimedia | Fotografía | Audiovisual</h3>
+            </div>
+            </div>
+            <a class="boton-home" href="/formulario/index.html">Contratar</a>
+            </article>
+
+            <article class="videos-menu">
+              <h3 class="menu-desc">Contenido audiovisual</h3>
+              <div class="audiovisual">
+                <div>
+                <p class="menu">Creo contenido audiovisual combinando creatividad, humor y narrativa para transformar ideas en videos que conecten con las personas.</p>
+                <p class="menu">Cada proyecto es una oportunidad para experimentar con la edición, el ritmo, los recursos visuales y el storytelling, buscando generar una experiencia entretenida y memorable.</p>
+                <p class="menu">Ofrezco creación y edición de contenido para plataformas digitales, desde la idea inicial hasta el resultado final.</p>
+                </div>
+                  <div class="video-card" data-video-id="https://www.youtube.com/embed/Q2hH5mog1WQ?si=J_jsjF-atohGhQR0">
+                        <div>
+                            <img class="imgcancion" src="/Videos/img/fin-steam-arg.jpg" alt="fin-steam-arg">
+                        </div>
+                        <h2 class="cancion">¿El fin de steam argentina?</h2>
+                    </div>
+                    </div>
+                    <a class="boton-home" href="/videos/index.html">Ver más</a>
+            </article>
+       
+
+            <article class="fotografia-menu" id="sec">
+              <div>
+                <h3 class="menu-desc">Fotografía</h3>
+              </div>
+                <div class="fotos">
+                  <div>
+                <p class="menu">Me gusta la fotografía porque permite capturar momentos y conservar experiencias que podemos volver a vivir cada vez que miramos una imagen.</p>
+                <p class="menu">Cada fotografía es una oportunidad para explorar la composición, la iluminación, los colores y los detalles, transformando escenas cotidianas en imágenes con identidad propia.</p>
+                <p class="menu">Ofrezco servicios de fotografía y edición de imágenes, cuidando cada detalle desde la captura hasta el resultado final.</p>
+              </div>
+              <div class="gallery">
+                  <img src="/Fotografia/img/colectivo-mov.jpg" alt="foto-movimiento" class="gallery-item">
+              </div>
+            </div>
+               <a class="boton-home" href="/fotografia/index.html">Ver más</a>
+               </article>
+
+
+            <article class="fotografia-menu">
+              <div>
+                <h3 class="menu-desc">Branding</h3>
+              </div>
+                <div class="fotos">
+                  <div>
+                <p class="menu">El branding permite construir una identidad visual que represente la personalidad y los valores de una marca, haciendo que se destaque y conecte con su público.</p>
+                <p class="menu">Ofrezco servicios de diseño de identidad visual, creación de logotipos y piezas gráficas, trabajando con colores, tipografías y elementos visuales para darle a cada marca una imagen única y reconocible.</p>
+              </div>
+              <div class="gallery">
+                  <img src="/branding/img/triptico.png" alt="triptico-diseño" class="gallery-item">
+              </div>
+            </div>
+               <a class="boton-home" href="/branding/index.html">Ver más</a>
+            </article>
+    
+
+        </section>
+
+    </main>
+    <footer class="footer">
+      <p class="foot-p">Contactos</p>
+      <a class="footer-logos" href="https://www.instagram.com/frann.henseler/" target="_blank"> <img src="/img/instagram.png" alt="instagram">Instagram</a>
+      <a class="footer-logos" href="https://www.youtube.com/@DobleteDenigrante" target="_blank"> <img src="/img/youtube.png" alt="youtube">Youtube</a>
+      <a class="footer-logos" href="https://wa.me/5491139178246" target="_blank"> <img src="/img/whatsapp.png" alt="whatsapp">Whatsapp</a>
+      <a class="footer-logos" href="https://outlook.office.com/mail/deeplink/compose?to=fhenseler@uade.edu.ar" target="_blank"> <img src="/img/mail.png" alt="mail">Email</a>
+      <a class="boton-home" href="/formulario/index.html">Contratar</a>
+    </footer>
+</body>
+</html>
